@@ -1,0 +1,6 @@
+{
+  "name": "SlitRig",
+  "description": "Face rigging workbench for GLB, FBX, and ZIP models using MediaPipe lip tracing, discrete slit-and-pocket puppet mouth shape swaps, webcam mocap, audio lip-sync, and head/neck/jaw bones.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
